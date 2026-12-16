@@ -1,0 +1,12 @@
+DOMAIN = $(PACKAGE)
+subdir = po
+top_builddir = ..
+XGETTEXT_OPTIONS = --keyword=_ --keyword=N_
+COPYRIGHT_HOLDER = Areaconv contributors
+MSGID_BUGS_ADDRESS = alex@example.org
+EXTRA_LOCALE_DIR =
+PO_DOMAIN = $(DOMAIN)
+PO = ru.po
+GMO = ru.gmo
+DISTFILES = $(PO)
+CATALOGS = $(GMO)

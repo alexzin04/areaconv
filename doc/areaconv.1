@@ -1,0 +1,55 @@
+.TH AREACONV 1 "December 2026" "areaconv 1.0" "User Commands"
+.SH NAME
+areaconv \- convert between area units
+.SH SYNOPSIS
+.B areaconv
+.I VALUE FROM TO
+.br
+.B areaconv
+.BR --help | --version
+.SH DESCRIPTION
+.B areaconv
+converts an area value from one supported unit to another.
+.SH UNITS
+.RS
+.TP
+.B mm2
+square millimetre
+.TP
+.B cm2
+square centimetre
+.TP
+.B m2
+square metre
+.TP
+.B km2
+square kilometre
+.TP
+.B a
+are
+.TP
+.B ha
+hectare
+.TP
+.B acre
+international acre
+.TP
+.B ft2
+square foot
+.RE
+.SH EXAMPLES
+.TP
+.B areaconv 2 acre ha
+Convert two acres to hectares.
+.TP
+.B areaconv 100 m2 ft2
+Convert one hundred square metres to square feet.
+.SH OPTIONS
+.TP
+.BR -h , " --help"
+Show command-line help.
+.TP
+.BR -V , " --version"
+Show version information.
+.SH AUTHOR
+Areaconv contributors.
